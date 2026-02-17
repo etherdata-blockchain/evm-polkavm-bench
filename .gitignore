@@ -1,0 +1,17 @@
+# Rust build
+/target/
+
+# Foundry build
+/out/
+/cache/
+/lib/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo

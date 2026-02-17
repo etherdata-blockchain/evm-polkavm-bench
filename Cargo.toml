@@ -1,0 +1,36 @@
+[package]
+name = "evm-polkavm-bench"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+# EVM execution
+revm = { version = "19.0", default-features = false, features = ["std"] }
+
+# PolkaVM execution
+polkavm = "0.30"
+
+# Ethereum types and ABI
+alloy-primitives = "0.8"
+alloy-sol-types = "0.8"
+
+# Utilities
+anyhow = "1.0"
+hex = "0.4"
+
+[dev-dependencies]
+# Benchmarking
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[lib]
+name = "evm_polkavm_bench"
+path = "src/lib.rs"
+
+[[bench]]
+name = "comparison"
+harness = false
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
