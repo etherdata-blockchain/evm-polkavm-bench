@@ -42,7 +42,7 @@ evm-polkavm-bench/
 
 ## Prerequisites
 
-- **Rust** (stable, 1.75+)
+- **Rust** (stable, 1.90+)
 - **foundry-polkavm** — for compiling Solidity to both EVM and PolkaVM bytecode
   - Install: https://paritytech.github.io/foundry-book-polkadot/
 
